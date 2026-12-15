@@ -51,7 +51,7 @@ async function makeRequest(endpoint, method = 'GET', body = null) {
         if (response.status === 401 || response.status === 403) {
             console.warn('[API] Auth error, clearing token and redirecting');
             localStorage.removeItem('authToken');
-            window.location.href = '/html/login.html';
+            window.location.href = 'login.html';
             return null;
         }
 

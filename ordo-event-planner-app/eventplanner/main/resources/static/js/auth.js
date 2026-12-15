@@ -53,7 +53,7 @@ async function handleLogin(event) {
         // Show success message and redirect
         showSuccess('Login successful! Redirecting...');
         setTimeout(() => {
-            window.location.href = '/html/dashboard.html';
+            window.location.href = 'dashboard.html';
         }, 1000);
 
     } catch (error) {
@@ -88,7 +88,7 @@ async function handleRegister(event) {
         clearError();
         showSuccess('Registration successful! Redirecting to login...');
         setTimeout(() => {
-            window.location.href = '/html/login.html';
+            window.location.href = 'login.html';
         }, 2000);
 
     } catch (error) {
@@ -133,7 +133,7 @@ function isTokenValid() {
 // Redirect to login if not authenticated
 function requireLogin() {
     if (!isAuthenticated()) {
-        window.location.href = '/html/login.html';
+        window.location.href = 'login.html';
     }
 }
 
@@ -181,7 +181,7 @@ function showSuccess(message) {
 function updateNavbar() {
     if (isAuthenticated()) {
         const email = getCurrentUserEmail();
-        const loginLink = document.querySelector('a[href="/html/login.html"]');
+        const loginLink = document.querySelector('a[href="login.html"]');
         if (loginLink) {
             loginLink.textContent = `Logout (${email})`;
             loginLink.href = '#';

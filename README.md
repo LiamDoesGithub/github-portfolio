@@ -10,13 +10,17 @@ A multi-page website exploring sword history across ancient, medieval, and moder
 
 - **Technologies:** HTML, CSS
 - **Features:** Responsive navigation, historical timelines, media pages
+- **Website:** [Visit Liam's Swords](https://liamdoesgithub.github.io/github-portfolio/liams-swords/)
 - **Source:** [View project](./liams-swords)
 
 ### Ordo — Event Planner
-A presentation for an event-planning application developed as a final project.
+A web-based event-planning project developed as a final project.
 
-- **Technologies:** Product design, presentation planning
-- **Project overview:** [View presentation](./ordo-event-planner-app/Final%20Project%20Power%20Point.pdf)
+- **Technologies:** HTML, CSS, JavaScript, Java, Spring Boot, MySQL
+- **Features:** Event browsing, dashboards, login and signup screens
+- **Website:** [Visit Ordo](https://liamdoesgithub.github.io/github-portfolio/ordo-event-planner-app/)
+- **Source:** [View project](./ordo-event-planner-app)
+- **Presentation:** [View final project presentation](./ordo-event-planner-app/Final%20Project%20Power%20Point.pdf)
 
 ## Skills
 
