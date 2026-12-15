@@ -10,7 +10,7 @@ A personal portfolio for showcasing my web development and software projects.
 ## Featured Projects
 
 <div class="project-title">
-<img class="project-logo" src="./liams-swords/liam_logo.png" alt="Liam's Swords logo">
+<img class="project-logo" src="./liams-swords/liam_logo.png" alt="Liam's Swords logo" width="40" height="40">
 <h3>Liam's Swords</h3>
 </div>
 
@@ -21,7 +21,7 @@ A multi-page website exploring sword history across ancient, medieval, and moder
 - **Website:** [Visit Liam's Swords](https://liamdoesgithub.github.io/github-portfolio/liams-swords/)
 
 <div class="project-title">
-<img class="project-logo" src="./assets/images/ordo-clock.svg" alt="Ordo clock logo">
+<img class="project-logo" src="./assets/images/ordo-clock.svg" alt="Ordo clock logo" width="40" height="40">
 <h3>Ordo — Event Planner</h3>
 </div>
 
