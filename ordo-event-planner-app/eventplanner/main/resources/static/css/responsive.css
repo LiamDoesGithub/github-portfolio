@@ -1,0 +1,26 @@
+/*
+============================================================================
+Responsive Design Stylesheet (responsive.css)
+============================================================================
+PURPOSE: Contains media queries and responsive design rules for mobile,
+tablet, and desktop devices. Ensures the app works well on all screen sizes.
+
+USED BY: All HTML files in frontend/html/
+DEPENDS ON: style.css (extends main styles)
+============================================================================
+*/
+
+/* ============================================================================ */
+/* RESPONSIVE DESIGN - MOBILE, TABLET, DESKTOP */
+/* ============================================================================ */
+
+/* TODO: Add mobile media query (max-width: 768px) */
+/* TODO: Adjust layout for smaller screens */
+/* TODO: Adjust event cards to stack in single column on mobile */
+/* TODO: Adjust font sizes for readability */
+
+/* TODO: Add tablet media query (min-width: 769px, max-width: 1024px) */
+/* TODO: Display event cards in 2-column layout on tablet */
+
+/* TODO: Add desktop media query (min-width: 1025px) */
+/* TODO: Display event cards in 3-column layout on desktop */
