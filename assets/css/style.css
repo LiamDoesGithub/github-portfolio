@@ -43,6 +43,28 @@ h3 {
     color: #E5E7EB;
 }
 
+.project-title {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 12px;
+}
+
+.project-title h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.project-logo {
+    width: 56px;
+    height: 56px;
+    flex: 0 0 56px;
+    border-radius: 10px;
+    object-fit: contain;
+    background: #FFFFFF;
+    padding: 4px;
+}
+
 a {
     color: #60A5FA;
     font-weight: bold;

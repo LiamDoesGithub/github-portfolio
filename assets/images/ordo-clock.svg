@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Clock">
+    <circle cx="32" cy="32" r="27" fill="#334155" stroke="#60A5FA" stroke-width="4"/>
+    <circle cx="32" cy="32" r="3" fill="#E5E7EB"/>
+    <path d="M32 32V17M32 32L43 38" fill="none" stroke="#E5E7EB" stroke-width="4" stroke-linecap="round"/>
+    <path d="M32 5V10M32 54V59M5 32H10M54 32H59" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
+</svg>
