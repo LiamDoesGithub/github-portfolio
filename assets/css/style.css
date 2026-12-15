@@ -56,10 +56,10 @@ h3 {
 }
 
 .project-logo {
-    width: 56px;
-    height: 56px;
-    flex: 0 0 56px;
-    border-radius: 10px;
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+    border-radius: 8px;
     object-fit: contain;
     background: #FFFFFF;
     padding: 4px;

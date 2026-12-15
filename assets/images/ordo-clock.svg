@@ -1,6 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Clock">
-    <circle cx="32" cy="32" r="27" fill="#334155" stroke="#60A5FA" stroke-width="4"/>
-    <circle cx="32" cy="32" r="3" fill="#E5E7EB"/>
-    <path d="M32 32V17M32 32L43 38" fill="none" stroke="#E5E7EB" stroke-width="4" stroke-linecap="round"/>
-    <path d="M32 5V10M32 54V59M5 32H10M54 32H59" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ordo">
+    <defs>
+        <linearGradient id="frame" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#93C5FD"/>
+            <stop offset="1" stop-color="#2563EB"/>
+        </linearGradient>
+        <linearGradient id="face" x1="16" y1="14" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#1E293B"/>
+            <stop offset="1" stop-color="#0F172A"/>
+        </linearGradient>
+    </defs>
+    <circle cx="32" cy="32" r="28" fill="#0F172A" stroke="url(#frame)" stroke-width="4"/>
+    <circle cx="32" cy="32" r="22" fill="url(#face)" stroke="#64748B" stroke-width="1"/>
+    <path d="M32 32V18.5M32 32L43.5 38.5" fill="none" stroke="#F8FAFC" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="32" cy="32" r="3.5" fill="#60A5FA"/>
+    <circle cx="32" cy="32" r="1.5" fill="#F8FAFC"/>
+    <g fill="#94A3B8">
+        <rect x="30.5" y="12.5" width="3" height="5" rx="1.5"/>
+        <rect x="30.5" y="46.5" width="3" height="5" rx="1.5"/>
+        <rect x="12.5" y="30.5" width="5" height="3" rx="1.5"/>
+        <rect x="46.5" y="30.5" width="5" height="3" rx="1.5"/>
+    </g>
+    <path d="M22 54.5C28.5 57.5 35.5 57.5 42 54.5" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round"/>
 </svg>
