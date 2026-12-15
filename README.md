@@ -1,4 +1,4 @@
-# **Online Portfolio:** 
+# Project Portfolio
 # Liam Wannemacher — Online Portfolio
 
 A personal portfolio for showcasing my web development and software projects.
